@@ -1,0 +1,8 @@
+Copy the UCI dataset FILE here (not a folder), named exactly:
+
+    Training Dataset.arff
+
+Final location:  PHISH-X/data/raw/Training Dataset.arff
+
+Source: https://archive.ics.uci.edu/dataset/327/phishing+websites
+(The dataset is intentionally not bundled in this project.)

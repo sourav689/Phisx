@@ -1,0 +1,82 @@
+{
+  "decision_tree": {
+    "labels": [
+      "Phishing",
+      "Legitimate"
+    ],
+    "matrix": [
+      [
+        865,
+        115
+      ],
+      [
+        47,
+        1184
+      ]
+    ],
+    "true_positive_phishing": 865,
+    "false_negative_phishing": 115,
+    "false_positive_phishing": 47,
+    "true_negative_legitimate": 1184
+  },
+  "random_forest": {
+    "labels": [
+      "Phishing",
+      "Legitimate"
+    ],
+    "matrix": [
+      [
+        878,
+        102
+      ],
+      [
+        48,
+        1183
+      ]
+    ],
+    "true_positive_phishing": 878,
+    "false_negative_phishing": 102,
+    "false_positive_phishing": 48,
+    "true_negative_legitimate": 1183
+  },
+  "knn": {
+    "labels": [
+      "Phishing",
+      "Legitimate"
+    ],
+    "matrix": [
+      [
+        910,
+        70
+      ],
+      [
+        50,
+        1181
+      ]
+    ],
+    "true_positive_phishing": 910,
+    "false_negative_phishing": 70,
+    "false_positive_phishing": 50,
+    "true_negative_legitimate": 1181
+  },
+  "hard_voting_ensemble": {
+    "labels": [
+      "Phishing",
+      "Legitimate"
+    ],
+    "matrix": [
+      [
+        874,
+        106
+      ],
+      [
+        43,
+        1188
+      ]
+    ],
+    "true_positive_phishing": 874,
+    "false_negative_phishing": 106,
+    "false_positive_phishing": 43,
+    "true_negative_legitimate": 1188
+  }
+}

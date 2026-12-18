@@ -1,0 +1,313 @@
+{
+  "target_column": "Result",
+  "features": [
+    {
+      "name": "having_IP_Address",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.003803491362255551,
+      "description": null
+    },
+    {
+      "name": "URL_Length",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.0019343600586693953,
+      "description": null
+    },
+    {
+      "name": "Shortining_Service",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.002217040053080266,
+      "description": null
+    },
+    {
+      "name": "having_At_Symbol",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.0016019472073162677,
+      "description": null
+    },
+    {
+      "name": "double_slash_redirecting",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 0.0004770411117430984,
+      "description": null
+    },
+    {
+      "name": "Prefix_Suffix",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.08554418651762369,
+      "description": null
+    },
+    {
+      "name": "having_Sub_Domain",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.07785940053183507,
+      "description": null
+    },
+    {
+      "name": "SSLfinal_State",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.346746243222075,
+      "description": null
+    },
+    {
+      "name": "Domain_registeration_length",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.024485750768256737,
+      "description": null
+    },
+    {
+      "name": "Favicon",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 1.997739586823144e-05,
+      "description": null
+    },
+    {
+      "name": "port",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 0.0009129153677460977,
+      "description": null
+    },
+    {
+      "name": "HTTPS_token",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 0.0007081374899226278,
+      "description": null
+    },
+    {
+      "name": "Request_URL",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.031390463039360245,
+      "description": null
+    },
+    {
+      "name": "URL_of_Anchor",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.33262938265120934,
+      "description": null
+    },
+    {
+      "name": "Links_in_tags",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.031975951313760825,
+      "description": null
+    },
+    {
+      "name": "SFH",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.0255388448870833,
+      "description": null
+    },
+    {
+      "name": "Submitting_to_email",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 0.0002084416199614747,
+      "description": null
+    },
+    {
+      "name": "Abnormal_URL",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.0014711255644010435,
+      "description": null
+    },
+    {
+      "name": "Redirect",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 0.0002509985435527329,
+      "description": null
+    },
+    {
+      "name": "on_mouseover",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 0.0009981438612398086,
+      "description": null
+    },
+    {
+      "name": "RightClick",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 0.00011730169363899368,
+      "description": null
+    },
+    {
+      "name": "popUpWidnow",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 2.9121487144012637e-05,
+      "description": null
+    },
+    {
+      "name": "Iframe",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": false,
+      "mutual_info_score": 1.4604983407662253e-06,
+      "description": null
+    },
+    {
+      "name": "age_of_domain",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.007619898970868344,
+      "description": null
+    },
+    {
+      "name": "DNSRecord",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.003727874538572984,
+      "description": null
+    },
+    {
+      "name": "web_traffic",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.07784002809541973,
+      "description": null
+    },
+    {
+      "name": "Page_Rank",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.006097515274584936,
+      "description": null
+    },
+    {
+      "name": "Google_Index",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.007483999455555973,
+      "description": null
+    },
+    {
+      "name": "Links_pointing_to_page",
+      "allowed_values": [
+        -1,
+        0,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.0029168188068398465,
+      "description": null
+    },
+    {
+      "name": "Statistical_report",
+      "allowed_values": [
+        -1,
+        1
+      ],
+      "selected": true,
+      "mutual_info_score": 0.0033763163598071466,
+      "description": null
+    }
+  ]
+}

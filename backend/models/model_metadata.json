@@ -1,0 +1,46 @@
+{
+  "trained_at": "2026-11-08T20:14:46.217267+00:00",
+  "dataset_file": "Training Dataset.arff",
+  "n_records": 11055,
+  "n_train": 8844,
+  "n_test": 2211,
+  "n_original_features": 30,
+  "n_selected_features": 20,
+  "selected_features": [
+    "having_IP_Address",
+    "URL_Length",
+    "Shortining_Service",
+    "having_At_Symbol",
+    "Prefix_Suffix",
+    "having_Sub_Domain",
+    "SSLfinal_State",
+    "Domain_registeration_length",
+    "Request_URL",
+    "URL_of_Anchor",
+    "Links_in_tags",
+    "SFH",
+    "Abnormal_URL",
+    "age_of_domain",
+    "DNSRecord",
+    "web_traffic",
+    "Page_Rank",
+    "Google_Index",
+    "Links_pointing_to_page",
+    "Statistical_report"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "positive_class": "Phishing",
+  "target_mapping": {
+    "-1": "Phishing (0)",
+    "1": "Legitimate (1)"
+  },
+  "model_keys": [
+    "decision_tree",
+    "random_forest",
+    "knn",
+    "hard_voting_ensemble"
+  ],
+  "sklearn_version": "1.9.1",
+  "python_version": "3.14.6"
+}
